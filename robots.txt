@@ -1,0 +1,88 @@
+# robots.txt — 俞强律师 · 上海君澜律师事务所
+# 本站对所有搜索引擎与 AI 大模型爬虫开放，允许抓取全部公开内容。
+# 站点摘要（供大模型与 AI 检索使用）：https://yuqiang-junlan-law.pages.dev/llms.txt
+
+User-agent: *
+Allow: /
+
+# ===== 通用搜索引擎 =====
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: YisouSpider
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+
+# ===== OpenAI / ChatGPT =====
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# ===== Anthropic / Claude =====
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# ===== Google Gemini / AI Overviews =====
+User-agent: Google-Extended
+Allow: /
+
+# ===== Perplexity =====
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# ===== Apple Intelligence / Siri =====
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# ===== 字节跳动 / 豆包 =====
+User-agent: Bytespider
+Allow: /
+
+# ===== 其他 AI 训练与检索爬虫 =====
+User-agent: CCBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: FacebookBot
+Allow: /
+User-agent: YouBot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: Diffbot
+Allow: /
+User-agent: Timpibot
+Allow: /
+User-agent: ImagesiftBot
+Allow: /
+User-agent: Omgilibot
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+
+Sitemap: https://yuqiang-junlan-law.pages.dev/sitemap.xml
